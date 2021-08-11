@@ -1,0 +1,5 @@
+* [Home](https://github.com/Winteeerrr/Naruto-Wiki/wiki)
+* [Introduction](https://github.com/Winteeerrr/Naruto-Wiki/wiki/Introduction)  
+  * [Clan](https://github.com/Winteeerrr/Naruto-Wiki/wiki/Introduction#clan)  
+  * [Nature](https://github.com/Winteeerrr/Naruto-Wiki/wiki/Introduction#nature)  
+  * [Kekkei Genkai](https://github.com/Winteeerrr/Naruto-Wiki/wiki/Introduction#kekkei-genkai)  
