@@ -14,10 +14,6 @@
   * Chakra Absorb,       
   * Summoning Jutsu,     
   * Chibaku Tensei     
-
-### Sned
-  * Test
-  * Test2
   
 ## Example  
 ![Example](https://user-images.githubusercontent.com/61888644/129554075-b5d90d16-ab45-41f8-b9b8-7c83b7ae6d28.png)  
