@@ -1,1 +1,5 @@
 Characters
+
+## Characters
+
+## Config Example
