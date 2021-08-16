@@ -3,3 +3,6 @@
   * [Clan](https://github.com/NarutoMC/Naruto-Wiki/wiki/Introduction#clan)  
   * [Nature](https://github.com/NarutoMC/Naruto-Wiki/wiki/Introduction#nature)  
   * [Kekkei Genkai](https://github.com/NarutoMC/Naruto-Wiki/wiki/Introduction#kekkei-genkai)  
+* [Custom Characters](https://github.com/NarutoMC/Naruto-Wiki/wiki/Characters)
+  * [Characters](https://github.com/NarutoMC/Naruto-Wiki/wiki/Characters#characters)
+  * [Config Example](https://github.com/NarutoMC/Naruto-Wiki/wiki/Characters#example)
