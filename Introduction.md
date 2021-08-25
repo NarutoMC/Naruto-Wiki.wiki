@@ -7,18 +7,6 @@ and the ability to see through solid objects. They possess an innate ability whi
 
 ### Uzumaki - 
 
-### Uchiha -
-
-### Senju -
-
-### Sarutobi -
-
-### Aburame -
-
-### Inuzuka -
-
-### Nara -
-
 ## Nature
 ### Wind -
 
