@@ -4,15 +4,15 @@
 ## Characters
 
 ### Winter               
-  * Sharingan,           
-  * Future Prediction,   
-  * Copy Cat,            
-  * Buff,                
-  * Rinnegan,            
-  * Almighty Push,       
-  * Almighty Pull,      
-  * Chakra Absorb,       
-  * Summoning Jutsu,     
+  * Sharingan           
+  * Future Prediction   
+  * Copy Cat            
+  * Buff                
+  * Rinnegan            
+  * Almighty Push       
+  * Almighty Pull      
+  * Chakra Absorb       
+  * Summoning Jutsu     
   * Chibaku Tensei     
   
 ## Example  
